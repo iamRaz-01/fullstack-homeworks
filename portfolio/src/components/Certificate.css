@@ -1,0 +1,41 @@
+.certificate-card {
+  width: 350px;
+  background-color: #050505;
+  border: 1px solid #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.certificate-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.certificate-content {
+  padding: 20px;
+}
+
+.certificate-content h2 {
+  color: white;
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.certificate-content p {
+  color: #aaa;
+  margin: 5px 0;
+}
+
+.certificate-content span {
+  color: #777;
+  font-size: 13px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.certificate-content a {
+  color: #8b5cf6;
+  text-decoration: none;
+  font-size: 13px;
+}
